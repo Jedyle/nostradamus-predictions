@@ -2,7 +2,7 @@
 
 Prévisions probabilistes produites chaque jour par un système automatique (modèles Claude,
 recherche web, ensemble de prévisionnistes calibré), publiées **avant** de connaître l'issue.
-Priorités : France, Italie, Russie. Mise à jour : 2026-12-15.
+Priorités : France, Italie, Russie. Mise à jour : 2026-12-16.
 
 **Score de Brier moyen (moyenne sur la durée de vie de chaque question ; 0 = parfait, plus bas = mieux) : aucune question résolue pour l'instant.**
 
