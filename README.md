@@ -2,19 +2,19 @@
 
 Prévisions probabilistes produites chaque jour par un système automatique (modèles Claude,
 recherche web, ensemble de prévisionnistes calibré), publiées **avant** de connaître l'issue.
-Priorités : France, Italie, Russie. Mise à jour : 2026-12-16.
+Priorités : France, Italie, Russie. Mise à jour : 2026-12-17.
 
 **Score de Brier moyen (moyenne sur la durée de vie de chaque question ; 0 = parfait, plus bas = mieux) : aucune question résolue pour l'instant.**
 
 ## Questions ouvertes
 | Question | Prévision actuelle | Clôture | Mise à jour |
 |---|---|---|---|
-| La loi de finances pour 2027 sera-t-elle promulguée et publiée au Journal officiel au plus tard le 31 décembre 2026 ? | Yes 80% · No 20% | 2026-12-31 | 2026-12-15 |
-| Le Conseil de l'UE adoptera-t-il formellement le 22e paquet de sanctions contre la Russie au plus tard le 31 décembre 2026 ? | Yes 93% · No 7% | 2026-12-31 | 2026-12-15 |
+| La loi de finances pour 2027 sera-t-elle promulguée et publiée au Journal officiel au plus tard le 31 décembre 2026 ? | Yes 87% · No 13% | 2026-12-31 | 2026-12-16 |
+| Le Conseil de l'UE adoptera-t-il formellement le 22e paquet de sanctions contre la Russie au plus tard le 31 décembre 2026 ? | Yes 93% · No 7% | 2026-12-31 | 2026-12-16 |
 | Un décret-loi autorisant la cession de matériels militaires à l'Ukraine en 2027 sera-t-il publié à la Gazzetta Ufficiale italienne au plus tard le 15 janvier 2027 ? | Yes 73% · No 27% | 2027-01-15 | 2026-12-15 |
 | La Réserve fédérale américaine relèvera-t-elle ses taux à l'issue de sa réunion des 26 et 27 janvier 2027 ? | Yes 66% · No 34% | 2027-01-27 | 2026-12-15 |
 | Quelle sera l'inflation annuelle en Russie en 2026 (décembre sur décembre) selon Rosstat ? | Moins de 6,5 % 0% · De 6,5 % à 7,0 % 1% · De 7,1 % à 7,6 % 9% · De 7,7 % à 8,1 % 55% | 2027-01-31 | 2026-12-15 |
-| À quelle date se tiendra le premier tour de l'élection présidentielle française de 2027 ? | 11 avril 2027 63% · 18 avril 2027 35% · Autre date 2% | 2027-02-15 | 2026-12-14 |
+| À quelle date se tiendra le premier tour de l'élection présidentielle française de 2027 ? | 11 avril 2027 65% · 18 avril 2027 33% · Autre date 2% | 2027-02-15 | 2026-12-16 |
 | La commission électorale nigériane (INEC) déclarera-t-elle Bola Tinubu vainqueur de l'élection présidentielle au plus tard le 15 février 2027 ? | Yes 78% · No 22% | 2027-02-15 | 2026-12-15 |
 | Le taux directeur de la Banque de Russie sera-t-il inférieur à 14 % à l'issue de sa réunion du 12 février 2027 ? | No 82% · Yes 18% | 2027-02-20 | 2026-12-15 |
 | Alberto Núñez Feijóo sera-t-il investi président du gouvernement espagnol par le Congrès des députés au plus tard le 28 février 2027 ? | Yes 70% · No 30% | 2027-02-28 | 2026-12-15 |
@@ -40,7 +40,7 @@ Priorités : France, Italie, Russie. Mise à jour : 2026-12-16.
 | — | | | |
 
 ## Vérifier que rien n'a été réécrit
-`ledger.jsonl` ne fait que s'allonger : 50 événements, dernière empreinte `2dda343c54077391…`.
+`ledger.jsonl` ne fait que s'allonger : 53 événements, dernière empreinte `08c9f86b1eb298b5…`.
 Chaque ligne contient `hash = sha256(prev + événement canonique)` : modifier ou supprimer une
 ligne passée casse toutes les empreintes suivantes. L'historique git horodate chaque ajout.
 Une prévision n'est prouvée antérieure à l'issue qu'à partir de la date du commit qui l'ajoute.
