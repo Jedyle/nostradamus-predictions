@@ -32,6 +32,7 @@ Priorités : France, Italie, Russie. Mise à jour : 2026-12-16.
 | Qui sera élu président de la République française en 2027 ? | Candidat du RN (Marine Le Pen ou Jordan Bardella) 53% · David Lisnard 25% · Autre candidat 9% · Édouard Philippe 5% | 2027-05-15 | 2026-12-14 |
 | La BCE aura-t-elle modifié son taux de dépôt entre le 1er janvier et le 30 juin 2027 ? | Yes 65% · No 35% | 2027-06-30 | 2026-12-14 |
 | Le taux de chômage en France (BIT, France hors Mayotte) publié par l'INSEE pour le T2 2027 sera-t-il supérieur ou égal à 7,5 % ? | Yes 96% · No 4% | 2027-08-31 | 2026-12-14 |
+| Selon Eurostat, au moins 40 % des entreprises de l'UE utiliseront-elles au moins une technologie d'intelligence artificielle en 2027 ? | Yes 73% · No 27% | 2027-12-31 | 2026-12-16 |
 
 ## Questions résolues
 | Question | Issue | Brier final | Brier moyen sur la durée |
@@ -39,7 +40,7 @@ Priorités : France, Italie, Russie. Mise à jour : 2026-12-16.
 | — | | | |
 
 ## Vérifier que rien n'a été réécrit
-`ledger.jsonl` ne fait que s'allonger : 48 événements, dernière empreinte `279d68b749b93538…`.
+`ledger.jsonl` ne fait que s'allonger : 50 événements, dernière empreinte `2dda343c54077391…`.
 Chaque ligne contient `hash = sha256(prev + événement canonique)` : modifier ou supprimer une
 ligne passée casse toutes les empreintes suivantes. L'historique git horodate chaque ajout.
 Une prévision n'est prouvée antérieure à l'issue qu'à partir de la date du commit qui l'ajoute.
