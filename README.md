@@ -21,8 +21,16 @@ sur des échéances courtes.
 | [Polymarket] Israel x Iran ceasefire continues through December 31? | Yes 90% · No 10% | 2027-01-01 | 2026-12-18 |
 | [Polymarket] Iran full airspace closure by December 31? | No 89% · Yes 11% | 2027-01-01 | 2026-12-18 |
 | [Polymarket] Will the 10-year Treasury yield dip below 4.8% before 2027? | No 87% · Yes 13% | 2027-01-01 | 2026-12-18 |
+| [Polymarket] Will Trump meet with Flávio Bolsonaro in 2026? | No 92% · Yes 8% | 2027-01-01 | 2026-12-18 |
+| [Polymarket] Belgium snap election called by December 31? | No 96% · Yes 4% | 2027-01-01 | 2026-12-18 |
+| [Polymarket] Next Russia-Ukraine senior diplomatic meeting by December 31, 2026? | No 71% · Yes 29% | 2027-01-01 | 2026-12-18 |
+| [Polymarket] AI lab announces Hodge Conjecture solution in 2026? | No 96% · Yes 4% | 2027-01-01 | 2026-12-18 |
+| [Polymarket] Will OpenAI have the best AI model at the end of December 2026? | Yes 70% · No 30% | 2027-01-01 | 2026-12-18 |
 | Un décret-loi autorisant la cession de matériels militaires à l'Ukraine en 2027 sera-t-il publié à la Gazzetta Ufficiale italienne au plus tard le 15 janvier 2027 ? | Yes 81% · No 19% | 2027-01-15 | 2026-12-18 |
+| [Polymarket] Will Bola Tinubu win the 2027 Nigerian Presidential Election? | Yes 82% · No 18% | 2027-01-17 | 2026-12-18 |
 | La Réserve fédérale américaine relèvera-t-elle ses taux à l'issue de sa réunion des 26 et 27 janvier 2027 ? | Yes 75% · No 25% | 2027-01-27 | 2026-12-18 |
+| [Polymarket] Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)? | No 73% · Yes 27% | 2027-01-27 | 2026-12-18 |
+| [Polymarket] Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | Yes 67% · No 33% | 2027-01-28 | 2026-12-18 |
 | Quelle sera l'inflation annuelle en Russie en 2026 (décembre sur décembre) selon Rosstat ? | Moins de 6,5 % 1% · De 6,5 % à 7,0 % 1% · De 7,1 % à 7,6 % 10% · De 7,7 % à 8,1 % 51% | 2027-01-31 | 2026-12-18 |
 | À quelle date se tiendra le premier tour de l'élection présidentielle française de 2027 ? | 11 avril 2027 65% · 18 avril 2027 33% · Autre date 2% | 2027-02-15 | 2026-12-16 |
 | La commission électorale nigériane (INEC) déclarera-t-elle Bola Tinubu vainqueur de l'élection présidentielle au plus tard le 15 février 2027 ? | Yes 77% · No 23% | 2027-02-15 | 2026-12-18 |
@@ -50,7 +58,7 @@ sur des échéances courtes.
 | — | | | |
 
 ## Vérifier que rien n'a été réécrit
-`ledger.jsonl` ne fait que s'allonger : 77 événements, dernière empreinte `7427fead5fc53e99…`.
+`ledger.jsonl` ne fait que s'allonger : 93 événements, dernière empreinte `c757b54ff39db303…`.
 Chaque ligne contient `hash = sha256(prev + événement canonique)` : modifier ou supprimer une
 ligne passée casse toutes les empreintes suivantes. L'historique git horodate chaque ajout.
 Une prévision n'est prouvée antérieure à l'issue qu'à partir de la date du commit qui l'ajoute.
