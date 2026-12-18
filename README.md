@@ -2,20 +2,30 @@
 
 Prévisions probabilistes produites chaque jour par un système automatique (modèles Claude,
 recherche web, ensemble de prévisionnistes calibré), publiées **avant** de connaître l'issue.
-Priorités : France, Italie, Russie. Mise à jour : 2026-12-17.
+Questions de tous sujets. Mise à jour : 2026-12-18.
+Les questions « [Polymarket] » sont reprises des marchés de prédiction pour se mesurer à eux
+sur des échéances courtes.
 
 **Score de Brier moyen (moyenne sur la durée de vie de chaque question ; 0 = parfait, plus bas = mieux) : aucune question résolue pour l'instant.**
 
 ## Questions ouvertes
 | Question | Prévision actuelle | Clôture | Mise à jour |
 |---|---|---|---|
-| La loi de finances pour 2027 sera-t-elle promulguée et publiée au Journal officiel au plus tard le 31 décembre 2026 ? | Yes 87% · No 13% | 2026-12-31 | 2026-12-16 |
-| Le Conseil de l'UE adoptera-t-il formellement le 22e paquet de sanctions contre la Russie au plus tard le 31 décembre 2026 ? | Yes 93% · No 7% | 2026-12-31 | 2026-12-16 |
-| Un décret-loi autorisant la cession de matériels militaires à l'Ukraine en 2027 sera-t-il publié à la Gazzetta Ufficiale italienne au plus tard le 15 janvier 2027 ? | Yes 73% · No 27% | 2027-01-15 | 2026-12-15 |
-| La Réserve fédérale américaine relèvera-t-elle ses taux à l'issue de sa réunion des 26 et 27 janvier 2027 ? | Yes 66% · No 34% | 2027-01-27 | 2026-12-15 |
-| Quelle sera l'inflation annuelle en Russie en 2026 (décembre sur décembre) selon Rosstat ? | Moins de 6,5 % 0% · De 6,5 % à 7,0 % 1% · De 7,1 % à 7,6 % 9% · De 7,7 % à 8,1 % 55% | 2027-01-31 | 2026-12-15 |
+| La loi de finances pour 2027 sera-t-elle promulguée et publiée au Journal officiel au plus tard le 31 décembre 2026 ? | Yes 90% · No 10% | 2026-12-31 | 2026-12-18 |
+| Le Conseil de l'UE adoptera-t-il formellement le 22e paquet de sanctions contre la Russie au plus tard le 31 décembre 2026 ? | Yes 97% · No 3% | 2026-12-31 | 2026-12-18 |
+| [Polymarket] Will Nicolás Maduro be the leader of Venezuela end of 2026? | No 98% · Yes 2% | 2027-01-01 | 2026-12-17 |
+| [Polymarket] Will Howard Lutnick leave the Trump administration before 2027? | No 85% · Yes 15% | 2027-01-01 | 2026-12-17 |
+| [Polymarket] Syrian troops enter Yemen by December 31, 2026? | No 97% · Yes 3% | 2027-01-01 | 2026-12-17 |
+| [Polymarket] Will there be at least 10000 measles cases in the U.S. in 2026? | No 69% · Yes 31% | 2027-01-01 | 2026-12-17 |
+| [Polymarket] Will Viking Therapeutics be acquired before 2027? | No 96% · Yes 4% | 2027-01-01 | 2026-12-18 |
+| [Polymarket] Israel x Iran ceasefire continues through December 31? | Yes 90% · No 10% | 2027-01-01 | 2026-12-18 |
+| [Polymarket] Iran full airspace closure by December 31? | No 89% · Yes 11% | 2027-01-01 | 2026-12-18 |
+| [Polymarket] Will the 10-year Treasury yield dip below 4.8% before 2027? | No 87% · Yes 13% | 2027-01-01 | 2026-12-18 |
+| Un décret-loi autorisant la cession de matériels militaires à l'Ukraine en 2027 sera-t-il publié à la Gazzetta Ufficiale italienne au plus tard le 15 janvier 2027 ? | Yes 81% · No 19% | 2027-01-15 | 2026-12-18 |
+| La Réserve fédérale américaine relèvera-t-elle ses taux à l'issue de sa réunion des 26 et 27 janvier 2027 ? | Yes 75% · No 25% | 2027-01-27 | 2026-12-18 |
+| Quelle sera l'inflation annuelle en Russie en 2026 (décembre sur décembre) selon Rosstat ? | Moins de 6,5 % 1% · De 6,5 % à 7,0 % 1% · De 7,1 % à 7,6 % 10% · De 7,7 % à 8,1 % 51% | 2027-01-31 | 2026-12-18 |
 | À quelle date se tiendra le premier tour de l'élection présidentielle française de 2027 ? | 11 avril 2027 65% · 18 avril 2027 33% · Autre date 2% | 2027-02-15 | 2026-12-16 |
-| La commission électorale nigériane (INEC) déclarera-t-elle Bola Tinubu vainqueur de l'élection présidentielle au plus tard le 15 février 2027 ? | Yes 78% · No 22% | 2027-02-15 | 2026-12-15 |
+| La commission électorale nigériane (INEC) déclarera-t-elle Bola Tinubu vainqueur de l'élection présidentielle au plus tard le 15 février 2027 ? | Yes 77% · No 23% | 2027-02-15 | 2026-12-18 |
 | Le taux directeur de la Banque de Russie sera-t-il inférieur à 14 % à l'issue de sa réunion du 12 février 2027 ? | No 82% · Yes 18% | 2027-02-20 | 2026-12-15 |
 | Alberto Núñez Feijóo sera-t-il investi président du gouvernement espagnol par le Congrès des députés au plus tard le 28 février 2027 ? | Yes 70% · No 30% | 2027-02-28 | 2026-12-15 |
 | Quelle sera la croissance du PIB réel de l'Italie en 2026 selon la première estimation annuelle de l'ISTAT ? | < 0 % 1% · 0 % à 0,5 % exclus 3% · 0,5 % à 1 % exclus 46% · >= 1 % 50% | 2027-03-31 | 2026-12-14 |
@@ -40,7 +50,7 @@ Priorités : France, Italie, Russie. Mise à jour : 2026-12-17.
 | — | | | |
 
 ## Vérifier que rien n'a été réécrit
-`ledger.jsonl` ne fait que s'allonger : 53 événements, dernière empreinte `08c9f86b1eb298b5…`.
+`ledger.jsonl` ne fait que s'allonger : 77 événements, dernière empreinte `7427fead5fc53e99…`.
 Chaque ligne contient `hash = sha256(prev + événement canonique)` : modifier ou supprimer une
 ligne passée casse toutes les empreintes suivantes. L'historique git horodate chaque ajout.
 Une prévision n'est prouvée antérieure à l'issue qu'à partir de la date du commit qui l'ajoute.
