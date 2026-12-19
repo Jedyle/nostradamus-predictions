@@ -11,14 +11,14 @@ sur des échéances courtes.
 ## Questions ouvertes
 | Question | Prévision actuelle | Clôture | Mise à jour |
 |---|---|---|---|
-| La loi de finances pour 2027 sera-t-elle promulguée et publiée au Journal officiel au plus tard le 31 décembre 2026 ? | Yes 87% · No 13% | 2026-12-31 | 2026-12-18 |
-| Le Conseil de l'UE adoptera-t-il formellement le 22e paquet de sanctions contre la Russie au plus tard le 31 décembre 2026 ? | Yes 97% · No 3% | 2026-12-31 | 2026-12-18 |
+| La loi de finances pour 2027 sera-t-elle promulguée et publiée au Journal officiel au plus tard le 31 décembre 2026 ? | Yes 91% · No 9% | 2026-12-31 | 2026-12-19 |
+| Le Conseil de l'UE adoptera-t-il formellement le 22e paquet de sanctions contre la Russie au plus tard le 31 décembre 2026 ? | Yes 97% · No 3% | 2026-12-31 | 2026-12-19 |
 | [Polymarket] Total Internet Blackout in Iran by December 31, 2026? | No 95% · Yes 5% | 2026-12-31 | 2026-12-18 |
 | [Polymarket] Will the 30-year Treasury yield dip below 5.20% before 2027? | No 87% · Yes 13% | 2026-12-31 | 2026-12-18 |
 | [Polymarket] Will Nicolás Maduro be the leader of Venezuela end of 2026? | No 98% · Yes 2% | 2027-01-01 | 2026-12-17 |
 | [Polymarket] Will Howard Lutnick leave the Trump administration before 2027? | No 85% · Yes 15% | 2027-01-01 | 2026-12-17 |
 | [Polymarket] Syrian troops enter Yemen by December 31, 2026? | No 97% · Yes 3% | 2027-01-01 | 2026-12-17 |
-| [Polymarket] Will there be at least 10000 measles cases in the U.S. in 2026? | No 69% · Yes 31% | 2027-01-01 | 2026-12-17 |
+| [Polymarket] Will there be at least 10000 measles cases in the U.S. in 2026? | Yes 87% · No 13% | 2027-01-01 | 2026-12-19 |
 | [Polymarket] Will Viking Therapeutics be acquired before 2027? | No 96% · Yes 4% | 2027-01-01 | 2026-12-18 |
 | [Polymarket] Israel x Iran ceasefire continues through December 31? | Yes 90% · No 10% | 2027-01-01 | 2026-12-18 |
 | [Polymarket] Iran full airspace closure by December 31? | No 89% · Yes 11% | 2027-01-01 | 2026-12-18 |
@@ -66,7 +66,7 @@ sur des échéances courtes.
 | — | | | |
 
 ## Vérifier que rien n'a été réécrit
-`ledger.jsonl` ne fait que s'allonger : 112 événements, dernière empreinte `9e23eeeaea85a9b1…`.
+`ledger.jsonl` ne fait que s'allonger : 115 événements, dernière empreinte `0b5be9016a51ec34…`.
 Chaque ligne contient `hash = sha256(prev + événement canonique)` : modifier ou supprimer une
 ligne passée casse toutes les empreintes suivantes. L'historique git horodate chaque ajout.
 Une prévision n'est prouvée antérieure à l'issue qu'à partir de la date du commit qui l'ajoute.
