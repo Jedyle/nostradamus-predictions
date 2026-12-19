@@ -2,7 +2,7 @@
 
 Prévisions probabilistes produites chaque jour par un système automatique (modèles Claude,
 recherche web, ensemble de prévisionnistes calibré), publiées **avant** de connaître l'issue.
-Questions de tous sujets. Mise à jour : 2026-12-19.
+Questions de tous sujets. Mise à jour : 2026-12-20.
 Les questions « [Polymarket] » sont reprises des marchés de prédiction pour se mesurer à eux
 sur des échéances courtes.
 
@@ -33,6 +33,14 @@ sur des échéances courtes.
 | [Polymarket] AI labs announce 1 Millennium solution in 2026? | Yes 83% · No 17% | 2027-01-01 | 2026-12-18 |
 | [Polymarket] Will Hamas agree to disarm by December 31? | No 91% · Yes 9% | 2027-01-01 | 2026-12-18 |
 | [Polymarket] Will 5-6 SpaceX Starship launches successfully reach Space in 2026? | Yes 66% · No 34% | 2027-01-01 | 2026-12-18 |
+| [Polymarket] Will the U.S. invade Cuba in 2026? | No 98% · Yes 3% | 2027-01-01 | 2026-12-19 |
+| [Polymarket] Mahmoud Abbas out as Palestinian President by December 31? | No 98% · Yes 2% | 2027-01-01 | 2026-12-19 |
+| [Polymarket] Will a Chinese company have one of the top 3 AI models by December 31? | No 98% · Yes 2% | 2027-01-01 | 2026-12-19 |
+| [Polymarket] SpaceX Starship fully reusable before 2027? | No 86% · Yes 14% | 2027-01-01 | 2026-12-19 |
+| [Polymarket] Will the average Ornn H100 rental price in December 2026 be above $2.80? | No 84% · Yes 16% | 2027-01-01 | 2026-12-19 |
+| [Polymarket] Miguel Díaz-Canel out as leader of Cuba by December 31? | No 95% · Yes 5% | 2027-01-01 | 2026-12-19 |
+| [Polymarket] Will China's annual inflation in 2026 be between 0.1% and 0.5%? | Yes 61% · No 39% | 2027-01-10 | 2026-12-19 |
+| [Polymarket] Will Brazil’s Annual Inflation in 2026 be between 5.00% and 5.49%? | Yes 87% · No 13% | 2027-01-13 | 2026-12-19 |
 | Un décret-loi autorisant la cession de matériels militaires à l'Ukraine en 2027 sera-t-il publié à la Gazzetta Ufficiale italienne au plus tard le 15 janvier 2027 ? | Yes 81% · No 19% | 2027-01-15 | 2026-12-18 |
 | [Polymarket] Will Bola Tinubu win the 2027 Nigerian Presidential Election? | Yes 82% · No 18% | 2027-01-17 | 2026-12-18 |
 | La Réserve fédérale américaine relèvera-t-elle ses taux à l'issue de sa réunion des 26 et 27 janvier 2027 ? | Yes 75% · No 25% | 2027-01-27 | 2026-12-18 |
@@ -66,7 +74,7 @@ sur des échéances courtes.
 | — | | | |
 
 ## Vérifier que rien n'a été réécrit
-`ledger.jsonl` ne fait que s'allonger : 115 événements, dernière empreinte `0b5be9016a51ec34…`.
+`ledger.jsonl` ne fait que s'allonger : 133 événements, dernière empreinte `41c25ad3fe70ecf7…`.
 Chaque ligne contient `hash = sha256(prev + événement canonique)` : modifier ou supprimer une
 ligne passée casse toutes les empreintes suivantes. L'historique git horodate chaque ajout.
 Une prévision n'est prouvée antérieure à l'issue qu'à partir de la date du commit qui l'ajoute.
