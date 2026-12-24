@@ -2,17 +2,17 @@
 
 Prévisions probabilistes produites chaque jour par un système automatique (modèles Claude,
 recherche web, ensemble de prévisionnistes calibré), publiées **avant** de connaître l'issue.
-Questions de tous sujets. Mise à jour : 2026-12-24.
+Questions de tous sujets. Mise à jour : 2026-12-25.
 Les questions « [Polymarket] » sont reprises des marchés de prédiction pour se mesurer à eux
 sur des échéances courtes.
 
-**Score de Brier moyen (moyenne sur la durée de vie de chaque question ; 0 = parfait, plus bas = mieux) : aucune question résolue pour l'instant ; questions de marché (Polymarket) : 1.445 sur 2.**
+**Score de Brier moyen (moyenne sur la durée de vie de chaque question ; 0 = parfait, plus bas = mieux) : aucune question résolue pour l'instant ; questions de marché (Polymarket) : 1.444 sur 2.**
 
 ## Questions ouvertes
 | Question | Prévision actuelle | Clôture | Mise à jour |
 |---|---|---|---|
-| La loi de finances pour 2027 sera-t-elle promulguée et publiée au Journal officiel au plus tard le 31 décembre 2026 ? | Yes 91% · No 9% | 2026-12-31 | 2026-12-23 |
-| Le Conseil de l'UE adoptera-t-il formellement le 22e paquet de sanctions contre la Russie au plus tard le 31 décembre 2026 ? | Yes 97% · No 3% | 2026-12-31 | 2026-12-23 |
+| La loi de finances pour 2027 sera-t-elle promulguée et publiée au Journal officiel au plus tard le 31 décembre 2026 ? | Yes 90% · No 10% | 2026-12-31 | 2026-12-24 |
+| Le Conseil de l'UE adoptera-t-il formellement le 22e paquet de sanctions contre la Russie au plus tard le 31 décembre 2026 ? | Yes 97% · No 3% | 2026-12-31 | 2026-12-24 |
 | [Polymarket] Total Internet Blackout in Iran by December 31, 2026? | No 95% · Yes 5% | 2026-12-31 | 2026-12-18 |
 | [Polymarket] Will the 30-year Treasury yield dip below 5.20% before 2027? | No 94% · Yes 6% | 2026-12-31 | 2026-12-22 |
 | [Polymarket] Will Badr bin Hamad Al Busaidi attend a US x Iran diplomatic meeting by December 31, 2026? | No 98% · Yes 2% | 2026-12-31 | 2026-12-20 |
@@ -21,15 +21,15 @@ sur des échéances courtes.
 | [Polymarket] Will Nicolás Maduro be the leader of Venezuela end of 2026? | No 97% · Yes 3% | 2027-01-01 | 2026-12-23 |
 | [Polymarket] Will Howard Lutnick leave the Trump administration before 2027? | No 95% · Yes 5% | 2027-01-01 | 2026-12-21 |
 | [Polymarket] Syrian troops enter Yemen by December 31, 2026? | No 98% · Yes 2% | 2027-01-01 | 2026-12-23 |
-| [Polymarket] Will there be at least 10000 measles cases in the U.S. in 2026? | Yes 87% · No 13% | 2027-01-01 | 2026-12-19 |
-| [Polymarket] Will Viking Therapeutics be acquired before 2027? | No 96% · Yes 4% | 2027-01-01 | 2026-12-18 |
-| [Polymarket] Israel x Iran ceasefire continues through December 31? | Yes 90% · No 10% | 2027-01-01 | 2026-12-18 |
-| [Polymarket] Iran full airspace closure by December 31? | No 89% · Yes 11% | 2027-01-01 | 2026-12-18 |
+| [Polymarket] Will there be at least 10000 measles cases in the U.S. in 2026? | Yes 86% · No 14% | 2027-01-01 | 2026-12-24 |
+| [Polymarket] Will Viking Therapeutics be acquired before 2027? | No 99% · Yes 1% | 2027-01-01 | 2026-12-24 |
+| [Polymarket] Israel x Iran ceasefire continues through December 31? | Yes 94% · No 6% | 2027-01-01 | 2026-12-24 |
+| [Polymarket] Iran full airspace closure by December 31? | No 94% · Yes 6% | 2027-01-01 | 2026-12-24 |
 | [Polymarket] Will the 10-year Treasury yield dip below 4.8% before 2027? | No 94% · Yes 6% | 2027-01-01 | 2026-12-22 |
-| [Polymarket] Will Trump meet with Flávio Bolsonaro in 2026? | No 92% · Yes 8% | 2027-01-01 | 2026-12-18 |
-| [Polymarket] Belgium snap election called by December 31? | No 96% · Yes 4% | 2027-01-01 | 2026-12-18 |
-| [Polymarket] Next Russia-Ukraine senior diplomatic meeting by December 31, 2026? | No 71% · Yes 29% | 2027-01-01 | 2026-12-18 |
-| [Polymarket] AI lab announces Hodge Conjecture solution in 2026? | No 96% · Yes 4% | 2027-01-01 | 2026-12-18 |
+| [Polymarket] Will Trump meet with Flávio Bolsonaro in 2026? | No 96% · Yes 4% | 2027-01-01 | 2026-12-24 |
+| [Polymarket] Belgium snap election called by December 31? | No 98% · Yes 2% | 2027-01-01 | 2026-12-24 |
+| [Polymarket] Next Russia-Ukraine senior diplomatic meeting by December 31, 2026? | No 91% · Yes 9% | 2027-01-01 | 2026-12-24 |
+| [Polymarket] AI lab announces Hodge Conjecture solution in 2026? | No 98% · Yes 2% | 2027-01-01 | 2026-12-24 |
 | [Polymarket] Will OpenAI have the best AI model at the end of December 2026? | Yes 88% · No 12% | 2027-01-01 | 2026-12-23 |
 | [Polymarket] US strike on Cuba by December 31? | No 92% · Yes 8% | 2027-01-01 | 2026-12-18 |
 | [Polymarket] Will the US federal government take a stake in NVIDIA Corporation? | No 97% · Yes 3% | 2027-01-01 | 2026-12-18 |
@@ -45,25 +45,25 @@ sur des échéances courtes.
 | [Polymarket] Will the average Ornn B200 rental price in December 2026 be above $8.40? | No 97% · Yes 3% | 2027-01-01 | 2026-12-22 |
 | [Polymarket] Will Russia enter Druzkhivka by December 31, 2026? | No 97% · Yes 3% | 2027-01-01 | 2026-12-21 |
 | [Polymarket] Will the US strike 9 countries in 2026? | No 95% · Yes 5% | 2027-01-01 | 2026-12-22 |
-| La Russie et l'Ukraine annonceront-elles toutes deux officiellement, au plus tard le 8 janvier 2027, un cessez-le-feu général prolongé au-delà du 8 janvier 2027 ? | No 93% · Yes 7% | 2027-01-09 | 2026-12-21 |
+| La Russie et l'Ukraine annonceront-elles toutes deux officiellement, au plus tard le 8 janvier 2027, un cessez-le-feu général prolongé au-delà du 8 janvier 2027 ? | No 94% · Yes 6% | 2027-01-09 | 2026-12-24 |
 | [Polymarket] Will China's annual inflation in 2026 be between 0.1% and 0.5%? | Yes 61% · No 39% | 2027-01-10 | 2026-12-19 |
-| Quel sera le taux de chômage aux États-Unis pour décembre 2026, selon la première publication du BLS ? | 4,0 % ou moins 37% · 4,1 % 36% · 4,2 % 18% · 4,3 % 6% | 2027-01-10 | 2026-12-21 |
+| Quel sera le taux de chômage aux États-Unis pour décembre 2026, selon la première publication du BLS ? | 4,0 % ou moins 36% · 4,1 % 37% · 4,2 % 18% · 4,3 % 6% | 2027-01-10 | 2026-12-24 |
 | [Polymarket] Will Brazil’s Annual Inflation in 2026 be between 5.00% and 5.49%? | Yes 87% · No 13% | 2027-01-13 | 2026-12-19 |
 | Un décret-loi autorisant la cession de matériels militaires à l'Ukraine en 2027 sera-t-il publié à la Gazzetta Ufficiale italienne au plus tard le 15 janvier 2027 ? | Yes 85% · No 15% | 2027-01-15 | 2026-12-23 |
 | [Polymarket] US x Iran effective ceasefire continues through January 15, 2027? | Yes 54% · No 46% | 2027-01-16 | 2026-12-21 |
-| [Polymarket] Will Bola Tinubu win the 2027 Nigerian Presidential Election? | Yes 82% · No 18% | 2027-01-17 | 2026-12-18 |
+| [Polymarket] Will Bola Tinubu win the 2027 Nigerian Presidential Election? | Yes 80% · No 20% | 2027-01-17 | 2026-12-24 |
 | [Polymarket] Will the UK’s 2026 inflation be between 3.5% and 3.9%? | Yes 51% · No 49% | 2027-01-21 | 2026-12-21 |
 | La Réserve fédérale américaine relèvera-t-elle ses taux à l'issue de sa réunion des 26 et 27 janvier 2027 ? | Yes 78% · No 22% | 2027-01-27 | 2026-12-23 |
-| [Polymarket] Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)? | No 73% · Yes 27% | 2027-01-27 | 2026-12-18 |
-| [Polymarket] Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | Yes 67% · No 33% | 2027-01-28 | 2026-12-18 |
+| [Polymarket] Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)? | No 85% · Yes 15% | 2027-01-27 | 2026-12-24 |
+| [Polymarket] Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | Yes 82% · No 18% | 2027-01-28 | 2026-12-24 |
 | Quelle sera l'inflation annuelle en Russie en 2026 (décembre sur décembre) selon Rosstat ? | Moins de 6,5 % 0% · De 6,5 % à 7,0 % 0% · De 7,1 % à 7,6 % 1% · De 7,7 % à 8,1 % 44% | 2027-01-31 | 2026-12-23 |
-| Des délégations officielles des États-Unis, de la Russie et de l'Ukraine se réuniront-elles en format trilatéral, en personne, entre le 22 décembre 2026 et le 31 janvier 2027 ? | No 70% · Yes 30% | 2027-01-31 | 2026-12-21 |
+| Des délégations officielles des États-Unis, de la Russie et de l'Ukraine se réuniront-elles en format trilatéral, en personne, entre le 22 décembre 2026 et le 31 janvier 2027 ? | No 73% · Yes 27% | 2027-01-31 | 2026-12-24 |
 | [Polymarket] Will the average Ornn H100 rental price in January 2027 be above $2.60? | Yes 57% · No 43% | 2027-02-01 | 2026-12-21 |
-| Quelle croissance mondiale le FMI prévoira-t-il pour 2027 dans sa mise à jour des Perspectives de l'économie mondiale (WEO) de janvier 2027 ? | 2,8 % ou moins 2% · 2,9 % 3% · 3,0 % 4% · 3,1 % 8% | 2027-02-05 | 2026-12-21 |
-| Quel pourcentage des voix Sadyr Japarov obtiendra-t-il à l'élection présidentielle kirghize prévue le 27 janvier 2027 ? | Moins de 70 % 4% · De 70 % à moins de 80 % 23% · De 80 % à moins de 90 % 51% · 90 % ou plus 22% | 2027-02-10 | 2026-12-21 |
-| À quelle date se tiendra le premier tour de l'élection présidentielle française de 2027 ? | 11 avril 2027 62% · 18 avril 2027 36% · Autre date 1% | 2027-02-15 | 2026-12-21 |
+| Quelle croissance mondiale le FMI prévoira-t-il pour 2027 dans sa mise à jour des Perspectives de l'économie mondiale (WEO) de janvier 2027 ? | 2,8 % ou moins 3% · 2,9 % 3% · 3,0 % 5% · 3,1 % 10% | 2027-02-05 | 2026-12-24 |
+| Quel pourcentage des voix Sadyr Japarov obtiendra-t-il à l'élection présidentielle kirghize prévue le 27 janvier 2027 ? | Moins de 70 % 6% · De 70 % à moins de 80 % 25% · De 80 % à moins de 90 % 49% · 90 % ou plus 21% | 2027-02-10 | 2026-12-24 |
+| À quelle date se tiendra le premier tour de l'élection présidentielle française de 2027 ? | 11 avril 2027 94% · 18 avril 2027 3% · Autre date 2% | 2027-02-15 | 2026-12-24 |
 | La commission électorale nigériane (INEC) déclarera-t-elle Bola Tinubu vainqueur de l'élection présidentielle au plus tard le 15 février 2027 ? | Yes 76% · No 24% | 2027-02-15 | 2026-12-23 |
-| Le taux directeur de la Banque de Russie sera-t-il inférieur à 14 % à l'issue de sa réunion du 12 février 2027 ? | No 98% · Yes 2% | 2027-02-20 | 2026-12-21 |
+| Le taux directeur de la Banque de Russie sera-t-il inférieur à 14 % à l'issue de sa réunion du 12 février 2027 ? | No 98% · Yes 2% | 2027-02-20 | 2026-12-24 |
 | Alberto Núñez Feijóo sera-t-il investi président du gouvernement espagnol par le Congrès des députés au plus tard le 28 février 2027 ? | Yes 78% · No 22% | 2027-02-28 | 2026-12-21 |
 | Isamaa arrivera-t-il en tête, en nombre de voix, aux élections législatives estoniennes du 7 mars 2027 ? | No 90% · Yes 10% | 2027-03-10 | 2026-12-21 |
 | Quelle sera la croissance du PIB réel de l'Italie en 2026 selon la première estimation annuelle de l'ISTAT ? | < 0 % 0% · 0 % à 0,5 % exclus 1% · 0,5 % à 1 % exclus 42% · >= 1 % 57% | 2027-03-31 | 2026-12-20 |
@@ -90,10 +90,10 @@ sur des échéances courtes.
 | Question | Issue | Brier final | Brier moyen sur la durée |
 |---|---|---|---|
 | [Polymarket] AI labs announce 1 Millennium solution in 2026? | No | 1.375 | 1.375 |
-| [Polymarket] SpaceX Starship fully reusable before 2027? | Yes | 1.525 | 1.516 |
+| [Polymarket] SpaceX Starship fully reusable before 2027? | Yes | 1.525 | 1.513 |
 
 ## Vérifier que rien n'a été réécrit
-`ledger.jsonl` ne fait que s'allonger : 225 événements, dernière empreinte `e7037bf046ac17e3…`.
+`ledger.jsonl` ne fait que s'allonger : 245 événements, dernière empreinte `3f0ee6a960146a01…`.
 Chaque ligne contient `hash = sha256(prev + événement canonique)` : modifier ou supprimer une
 ligne passée casse toutes les empreintes suivantes. L'historique git horodate chaque ajout.
 Une prévision n'est prouvée antérieure à l'issue qu'à partir de la date du commit qui l'ajoute.
