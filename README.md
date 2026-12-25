@@ -6,13 +6,12 @@ Questions de tous sujets. Mise à jour : 2026-12-25.
 Les questions « [Polymarket] » sont reprises des marchés de prédiction pour se mesurer à eux
 sur des échéances courtes.
 
-**Score de Brier moyen (moyenne sur la durée de vie de chaque question ; 0 = parfait, plus bas = mieux) : aucune question résolue pour l'instant ; questions de marché (Polymarket) : 1.444 sur 2.**
+**Score de Brier moyen (moyenne sur la durée de vie de chaque question ; 0 = parfait, plus bas = mieux) : 0.006 sur 1 questions ; questions de marché (Polymarket) : 1.444 sur 2.**
 
 ## Questions ouvertes
 | Question | Prévision actuelle | Clôture | Mise à jour |
 |---|---|---|---|
 | La loi de finances pour 2027 sera-t-elle promulguée et publiée au Journal officiel au plus tard le 31 décembre 2026 ? | Yes 90% · No 10% | 2026-12-31 | 2026-12-24 |
-| Le Conseil de l'UE adoptera-t-il formellement le 22e paquet de sanctions contre la Russie au plus tard le 31 décembre 2026 ? | Yes 97% · No 3% | 2026-12-31 | 2026-12-24 |
 | [Polymarket] Total Internet Blackout in Iran by December 31, 2026? | No 95% · Yes 5% | 2026-12-31 | 2026-12-18 |
 | [Polymarket] Will the 30-year Treasury yield dip below 5.20% before 2027? | No 94% · Yes 6% | 2026-12-31 | 2026-12-22 |
 | [Polymarket] Will Badr bin Hamad Al Busaidi attend a US x Iran diplomatic meeting by December 31, 2026? | No 98% · Yes 2% | 2026-12-31 | 2026-12-20 |
@@ -89,11 +88,12 @@ sur des échéances courtes.
 ## Questions résolues
 | Question | Issue | Brier final | Brier moyen sur la durée |
 |---|---|---|---|
+| Le Conseil de l'UE adoptera-t-il formellement le 22e paquet de sanctions contre la Russie au plus tard le 31 décembre 2026 ? | Yes | 0.001 | 0.006 |
 | [Polymarket] AI labs announce 1 Millennium solution in 2026? | No | 1.375 | 1.375 |
 | [Polymarket] SpaceX Starship fully reusable before 2027? | Yes | 1.525 | 1.513 |
 
 ## Vérifier que rien n'a été réécrit
-`ledger.jsonl` ne fait que s'allonger : 245 événements, dernière empreinte `3f0ee6a960146a01…`.
+`ledger.jsonl` ne fait que s'allonger : 246 événements, dernière empreinte `be0fdb2d0c369c3e…`.
 Chaque ligne contient `hash = sha256(prev + événement canonique)` : modifier ou supprimer une
 ligne passée casse toutes les empreintes suivantes. L'historique git horodate chaque ajout.
 Une prévision n'est prouvée antérieure à l'issue qu'à partir de la date du commit qui l'ajoute.
