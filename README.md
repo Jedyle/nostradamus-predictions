@@ -2,7 +2,7 @@
 
 Prévisions probabilistes produites chaque jour par un système automatique (modèles Claude,
 recherche web, ensemble de prévisionnistes calibré), publiées **avant** de connaître l'issue.
-Questions de tous sujets. Mise à jour : 2026-12-25.
+Questions de tous sujets. Mise à jour : 2026-12-26.
 Les questions « [Polymarket] » sont reprises des marchés de prédiction pour se mesurer à eux
 sur des échéances courtes.
 
@@ -11,8 +11,8 @@ sur des échéances courtes.
 ## Questions ouvertes
 | Question | Prévision actuelle | Clôture | Mise à jour |
 |---|---|---|---|
-| La loi de finances pour 2027 sera-t-elle promulguée et publiée au Journal officiel au plus tard le 31 décembre 2026 ? | Yes 90% · No 10% | 2026-12-31 | 2026-12-24 |
-| [Polymarket] Total Internet Blackout in Iran by December 31, 2026? | No 95% · Yes 5% | 2026-12-31 | 2026-12-18 |
+| La loi de finances pour 2027 sera-t-elle promulguée et publiée au Journal officiel au plus tard le 31 décembre 2026 ? | Yes 91% · No 9% | 2026-12-31 | 2026-12-25 |
+| [Polymarket] Total Internet Blackout in Iran by December 31, 2026? | No 97% · Yes 3% | 2026-12-31 | 2026-12-25 |
 | [Polymarket] Will the 30-year Treasury yield dip below 5.20% before 2027? | No 94% · Yes 6% | 2026-12-31 | 2026-12-22 |
 | [Polymarket] Will Badr bin Hamad Al Busaidi attend a US x Iran diplomatic meeting by December 31, 2026? | No 98% · Yes 2% | 2026-12-31 | 2026-12-20 |
 | [Polymarket] Will USD be between 2.5M and 3.0M Iranian rials on December 31? | Yes 69% · No 31% | 2026-12-31 | 2026-12-23 |
@@ -29,22 +29,22 @@ sur des échéances courtes.
 | [Polymarket] Belgium snap election called by December 31? | No 98% · Yes 2% | 2027-01-01 | 2026-12-24 |
 | [Polymarket] Next Russia-Ukraine senior diplomatic meeting by December 31, 2026? | No 91% · Yes 9% | 2027-01-01 | 2026-12-24 |
 | [Polymarket] AI lab announces Hodge Conjecture solution in 2026? | No 98% · Yes 2% | 2027-01-01 | 2026-12-24 |
-| [Polymarket] Will OpenAI have the best AI model at the end of December 2026? | Yes 88% · No 12% | 2027-01-01 | 2026-12-23 |
-| [Polymarket] US strike on Cuba by December 31? | No 92% · Yes 8% | 2027-01-01 | 2026-12-18 |
-| [Polymarket] Will the US federal government take a stake in NVIDIA Corporation? | No 97% · Yes 3% | 2027-01-01 | 2026-12-18 |
+| [Polymarket] Will OpenAI have the best AI model at the end of December 2026? | Yes 89% · No 11% | 2027-01-01 | 2026-12-25 |
+| [Polymarket] US strike on Cuba by December 31? | No 93% · Yes 7% | 2027-01-01 | 2026-12-25 |
+| [Polymarket] Will the US federal government take a stake in NVIDIA Corporation? | No 99% · Yes 1% | 2027-01-01 | 2026-12-25 |
 | [Polymarket] Will Hamas agree to disarm by December 31? | No 91% · Yes 9% | 2027-01-01 | 2026-12-22 |
 | [Polymarket] Will 5-6 SpaceX Starship launches successfully reach Space in 2026? | Yes 94% · No 6% | 2027-01-01 | 2026-12-21 |
 | [Polymarket] Will the U.S. invade Cuba in 2026? | No 98% · Yes 3% | 2027-01-01 | 2026-12-19 |
 | [Polymarket] Mahmoud Abbas out as Palestinian President by December 31? | No 98% · Yes 2% | 2027-01-01 | 2026-12-19 |
 | [Polymarket] Will a Chinese company have one of the top 3 AI models by December 31? | No 98% · Yes 2% | 2027-01-01 | 2026-12-19 |
-| [Polymarket] Will the average Ornn H100 rental price in December 2026 be above $2.80? | No 69% · Yes 31% | 2027-01-01 | 2026-12-23 |
+| [Polymarket] Will the average Ornn H100 rental price in December 2026 be above $2.80? | No 92% · Yes 8% | 2027-01-01 | 2026-12-25 |
 | [Polymarket] Miguel Díaz-Canel out as leader of Cuba by December 31? | No 95% · Yes 5% | 2027-01-01 | 2026-12-19 |
 | [Polymarket] Major airlines suspend Ben Gurion flights by December 31, 2026? | No 97% · Yes 3% | 2027-01-01 | 2026-12-20 |
 | [Polymarket] Will SpaceX have between 140-159 launches in 2026? | Yes 69% · No 31% | 2027-01-01 | 2026-12-21 |
 | [Polymarket] Will the average Ornn B200 rental price in December 2026 be above $8.40? | No 97% · Yes 3% | 2027-01-01 | 2026-12-22 |
 | [Polymarket] Will Russia enter Druzkhivka by December 31, 2026? | No 97% · Yes 3% | 2027-01-01 | 2026-12-21 |
-| [Polymarket] Will the US strike 9 countries in 2026? | No 95% · Yes 5% | 2027-01-01 | 2026-12-22 |
-| La Russie et l'Ukraine annonceront-elles toutes deux officiellement, au plus tard le 8 janvier 2027, un cessez-le-feu général prolongé au-delà du 8 janvier 2027 ? | No 94% · Yes 6% | 2027-01-09 | 2026-12-24 |
+| [Polymarket] Will the US strike 9 countries in 2026? | No 91% · Yes 9% | 2027-01-01 | 2026-12-25 |
+| La Russie et l'Ukraine annonceront-elles toutes deux officiellement, au plus tard le 8 janvier 2027, un cessez-le-feu général prolongé au-delà du 8 janvier 2027 ? | No 96% · Yes 4% | 2027-01-09 | 2026-12-25 |
 | [Polymarket] Will China's annual inflation in 2026 be between 0.1% and 0.5%? | Yes 61% · No 39% | 2027-01-10 | 2026-12-19 |
 | Quel sera le taux de chômage aux États-Unis pour décembre 2026, selon la première publication du BLS ? | 4,0 % ou moins 36% · 4,1 % 37% · 4,2 % 18% · 4,3 % 6% | 2027-01-10 | 2026-12-24 |
 | [Polymarket] Will Brazil’s Annual Inflation in 2026 be between 5.00% and 5.49%? | Yes 87% · No 13% | 2027-01-13 | 2026-12-19 |
@@ -93,7 +93,7 @@ sur des échéances courtes.
 | [Polymarket] SpaceX Starship fully reusable before 2027? | Yes | 1.525 | 1.513 |
 
 ## Vérifier que rien n'a été réécrit
-`ledger.jsonl` ne fait que s'allonger : 246 événements, dernière empreinte `be0fdb2d0c369c3e…`.
+`ledger.jsonl` ne fait que s'allonger : 254 événements, dernière empreinte `93021ff92e109367…`.
 Chaque ligne contient `hash = sha256(prev + événement canonique)` : modifier ou supprimer une
 ligne passée casse toutes les empreintes suivantes. L'historique git horodate chaque ajout.
 Une prévision n'est prouvée antérieure à l'issue qu'à partir de la date du commit qui l'ajoute.
